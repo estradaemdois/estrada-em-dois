@@ -24,6 +24,8 @@ Todo o conteúdo vem de viagens que fizemos. Preços, temperaturas e regras são
 - [Página do Brasil](https://estradaemdois.com.br/brasil.html)
 
 ## Ferramentas
+- [Mapas](https://estradaemdois.com.br/mapas.html): destinos de fim de semana a até 200 km de São José do Rio Preto num mapa e os roteiros do casal no mapa.
+- [Mapa: da Argentina ao Atacama de carro](https://estradaemdois.com.br/mapa-argentina-atacama.html): mapa interativo com as 6 paradas do roteiro de Salta a San Pedro de Atacama, com altitude e dicas.
 - [QuickTrip](https://estradaemdois.com.br/quicktrip/): sugere destinos de fim de semana saindo de São José do Rio Preto e cidades da região, com passeios, hospedagem e custo de combustível.
 
 ## Sobre
